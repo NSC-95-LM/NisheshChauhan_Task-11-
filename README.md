@@ -1,6 +1,7 @@
 # Mini-Project Assignment (Thala 7.)
 
 **Assignment Submission:** E-Commerce Checkout Flow Project
+
 **Submitted by:** Nishesh Chauhan (Task 11)
 
 ## About Project
