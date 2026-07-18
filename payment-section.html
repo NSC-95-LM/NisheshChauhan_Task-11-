@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NisheshChauhan_Task(11)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+
+    <main class="ps-main">
+        <div class="ps-main-left">
+            <h1 class="checkout">Checkout</h1>
+            <h1 class="contact-details">Contact Details</h1>
+            <div class="eid-lab-inp">
+                <label for="email">Email ID</label><br>
+                <input type="email" id="email" name="email" placeholder="john.doe@example.com">
+            </div>
+            <h2 class="payment">Payment</h2>
+            <div class="payment-card">
+                <ul class="payment-card-options-list">
+                    <li class="payment-card-option-item djcai " ><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M880-720v480q0 33-23.5 56.5T800-160H160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720Zm-720 80h640v-80H160v80Zm0 160v240h640v-240H160Zm0 240v-480 480Z"/></svg><h3>Card</h3></li>
+                    <li class="payment-card-option-item djcai " ><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M360-120v-80H240v-80h80v-400h-80v-80h120v-80h80v80h80v-80h80v85q52 14 86 56.5t34 98.5q0 29-10 55.5T682-497q35 21 56.5 57t21.5 80q0 66-47 113t-113 47v80h-80v-80h-80v80h-80Zm40-400h160q33 0 56.5-23.5T640-600q0-33-23.5-56.5T560-680H400v160Zm0 240h200q33 0 56.5-23.5T680-360q0-33-23.5-56.5T600-440H400v160Z"/></svg><h3>Crypto</h3></li>
+                    <li class="payment-card-option-item djcai " ><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M200-280v-280h80v280h-80Zm240 0v-280h80v280h-80ZM80-120v-80h800v80H80Zm600-160v-280h80v280h-80ZM80-640v-80l400-200 400 200v80H80Zm178-80h444-444Zm0 0h444L480-830 258-720Z"/></svg><h3>Bank</h3></li>
+                    <li class="payment-card-option-item djcai " ><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="currentColor"><path d="M480-160q-33 0-56.5-23.5T400-240q0-33 23.5-56.5T480-320q33 0 56.5 23.5T560-240q0 33-23.5 56.5T480-160Zm0-240q-33 0-56.5-23.5T400-480q0-33 23.5-56.5T480-560q33 0 56.5 23.5T560-480q0 33-23.5 56.5T480-400Zm0-240q-33 0-56.5-23.5T400-720q0-33 23.5-56.5T480-800q33 0 56.5 23.5T560-720q0 33-23.5 56.5T480-640Z"/></svg></li>
+                </ul>
+                <form action="#" method="post" class="grid-container">
+                    <div class="form-item">
+                        <label for="card-no">Card Number</label>
+                        <input type="text" id="card-no" name="card-no" placeholder="1234 5678 XXXX XXXX" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="exp">Expiry</label>
+                        <input type="text" id="exp" name="exp" placeholder="MM/YY" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="cvc">CVC</label>
+                        <input type="password" id="cvc" name="cvc" placeholder="***" required>
+                    </div>
+                    <div class="form-item">
+                        <label for="cty">Country</label>
+                        <select name="cty" id="cty" required>
+                            <option value="">Select Country</option>
+                            <option value="India">India</option>
+                            <option value="USA">United States of America</option>
+                            <option value="UK">United Kingdoms</option>
+                            <option value="Germany">Germany</option>
+                        </select>
+                    </div>
+                    <div class="form-item">
+                        <label for="zip">ZIP</label>
+                        <input type="text" id="zip" name="zip" placeholder="XXXXX" required>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+
+        <div class="sc-main-right">
+            <a href="shopping-cart.html" class="gbtc djcai" ><svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="currentColor"><path d="M560-240 320-480l240-240 56 56-184 184 184 184-56 56Z"/></svg><h1>Go Back to Cart</h1></a>
+            <h1 class="ord-sum">Order Summary</h1>
+            <div class="sc-main-right-card">
+                <label for="cou-cod" class="cou-cod">Enter Coupon Code</label><br>
+                <input type="text" id="cou-cod" name="cou-cod" placeholder="COUPON CODE">
+                <button class="app-cou">Apply Coupon</button>
+
+                <table class="table-2">
+                    <tbody>
+                        <tr> <td>Sub Total</td> <td>₹ 4,700</td> </tr>
+                        <tr> <td>Taxes (if applicable)</td> <td>₹ 199</td> </tr>
+                        <tr> <td>Dicount</td> <td>₹ 0</td> </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr> <td>Total</td> <td>₹ 4,999</td> </tr>
+                    </tfoot>
+                </table>
+            </div>
+            
+            <a href="#" class="make-payment djcai">
+                <svg xmlns="http://www.w3.org/2000/svg" height="30px" viewBox="0 -960 960 960" width="30px" fill="currentColor"><path d="M560-440q-50 0-85-35t-35-85q0-50 35-85t85-35q50 0 85 35t35 85q0 50-35 85t-85 35ZM280-320q-33 0-56.5-23.5T200-400v-320q0-33 23.5-56.5T280-800h560q33 0 56.5 23.5T920-720v320q0 33-23.5 56.5T840-320H280Zm80-80h400q0-33 23.5-56.5T840-480v-160q-33 0-56.5-23.5T760-720H360q0 33-23.5 56.5T280-640v160q33 0 56.5 23.5T360-400Zm440 240H120q-33 0-56.5-23.5T40-240v-440h80v440h680v80ZM280-400v-320 320Z"/></svg>
+                <h2>Pay Now ₹ 4,999</h2>
+            </a>
+
+            <ul>
+                <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5MGMS6ZnYU1IPbHddWVhho528_9aRgdJA6BSGLR9bXw&s=10" alt="secure-payment-img"></li>
+                <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWp-88IZFoU4QS27CdmkN3sMwkddfC4f7V7WbcQCs9ZQ&s=10" alt="Razorpay-img"></li>
+                <li><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvz5LaIzAZz32u21gKsj7cBwkO0vle12A_-clxxITG6g&s=10" alt="payment-protection-img"></li>
+            </ul>
+        </div>
+    </main>
+
+</body>
+</html>
